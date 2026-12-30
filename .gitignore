@@ -1,0 +1,31 @@
+# ── Datos reales: NUNCA subir ─────────────────────────
+*.xlsx
+*.xls
+*.xlsm
+data/real/
+data/privado/
+reportes_plc/
+# Modelos y recursos de la versión original (entrenados con datos reales).
+# Solo se permite subir el modelo de demostración.
+*.pkl
+!models/rf_model_demo.pkl
+logo_*.png
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ── Streamlit ─────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Sistema / editor ─────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*
