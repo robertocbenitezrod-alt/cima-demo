@@ -4,7 +4,7 @@ Sistema de apoyo a la decisión que **clasifica la merma de producción por lote
 
 > **Nota sobre los datos.** Este repositorio es una **demo pública con datos sintéticos**. Los datos de producción, el modelo original y los nombres reales de los instrumentos de planta son confidenciales y no se incluyen. Las variables, rangos y reglas que verás en la app son ilustrativos; las métricas de la sección *Resultados* corresponden al modelo original.
 
-**Demo en vivo:** `https://<tu-app>.streamlit.app` *(reemplazar después de desplegar)*
+**Demo en vivo:** https://cima-merma.streamlit.app 
 
 ![Captura de la app](assets/captura_app.png)
 
