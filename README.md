@@ -1,6 +1,6 @@
 # CIMA — Control Inteligente de Merma en Aglomerado
 
-Sistema de apoyo a la decisión que **clasifica la merma de producción por lote** en el proceso de aglomerado de café soluble, usando **Random Forest**. Se desarrolló como proyecto de la Maestría en Ingeniería Industrial (Tópicos de Inteligencia Artificial, TecNM / Instituto Tecnológico de Orizaba) con datos reales de una planta de **Empresa cafetalera**.
+Sistema de apoyo a la decisión que **clasifica la merma de producción por lote** en el proceso de aglomerado de café soluble, usando **Random Forest**. Se desarrolló como proyecto de la Maestría en Ingeniería Industrial (Tópicos de Inteligencia Artificial, TecNM / Instituto Tecnológico de Orizaba) con datos reales de una planta de una **Empresa cafetalera**.
 
 > **Nota sobre los datos.** Este repositorio es una **demo pública con datos sintéticos**. Los datos de producción, el modelo original y los nombres reales de los instrumentos de planta son confidenciales y no se incluyen. Las variables, rangos y reglas que verás en la app son ilustrativos; las métricas de la sección *Resultados* corresponden al modelo original.
 
